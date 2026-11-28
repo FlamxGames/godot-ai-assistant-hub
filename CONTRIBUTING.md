@@ -1,5 +1,8 @@
 ## 🚀 Contributing Guidelines
 
+> [!WARNING]
+> This project is currently not actively maintained. So I am not accepting new PRs. This is MIT licensed so you are free to make your own fork. Thank you for your interest though.
+
 Thank you for your interest in contributing to this project.
 
 This document provides clear guidance on what is expected from contributors and what you can expect from the review process. It isn’t long or very strict, so please don’t skip it.
