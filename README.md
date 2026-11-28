@@ -5,6 +5,13 @@
 <sub>([What's new?](#whats-new-in-the-latest-version))</sub>
 <sub>([Upgrading to a newer version](#upgrading-to-a-newer-version))</sub>
 
+> [!WARNING]
+> This project is currently unmaintained.
+>
+> The AI landscape changes very quickly, this was a fun an interesting project to do, but due to personal reasons I don't have the time to maintain it. I may reactive it in the future, I don't know at this point.
+> 
+> To all of you who contributed or engaged with this project in any productive way, thank you.
+
 A Flexible Godot Plugin for AI Assistants
 -----------------------------------------
 
